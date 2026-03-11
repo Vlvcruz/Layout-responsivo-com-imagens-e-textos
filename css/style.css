@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    padding: 20px;
+    font-family: "Bebas Neue", sans-serif;
+    background-color: #f4f4f4;
+}
+
+#teste {
+    display: flex;
+    flex-direction: row; 
+    flex-wrap: nowrap; 
+    gap: 20px; 
+    justify-content: center;
+    align-items: center; 
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.session-div, .txt_home {
+    flex: 1; 
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+
+.txt_home {
+    text-align: center;
+}
+
+img {
+    max-width: 100%; 
+    height: auto; 
+    display: block;
+    margin: 0 auto;
+}
+
+h1 {
+    font-size: 1.2rem;
+    color: #0056b3;
+}
+
+#cell_m{
+    display: none;
+}
+
+#cell_p{
+    display: none;
+}
+
+@media (max-width: 768px) {
+    #teste {
+        flex-direction: column; 
+    }
+
+    .session-div, .txt_home {
+        width: 100%;
+    }
+}
+@media (max-width: 390px) {
+#cell_m{
+    display: block;
+}
+
+#cell_p{
+    display: block;
+}
+
+#not{
+    display: none;
+}
+
+#desktop{
+    display: none;
+}
+
+    #teste {
+        flex-direction: column; 
+}
+
+    .session-div, .txt_home {
+        width: 100%;
+}
+
+}
